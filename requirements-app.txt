@@ -1,0 +1,10 @@
+PySide6>=6.6
+pywin32>=306
+opencv-python>=4.8
+numpy>=1.24
+Pillow>=10.0
+ddddocr>=1.4
+onnxruntime>=1.16
+paramiko>=3.0
+# 仅重新打包时需要：
+pyinstaller>=6.0

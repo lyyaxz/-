@@ -1,0 +1,11 @@
+{
+  "calibrated_at": "2026-12-12",
+  "host": "V1.0 实测标定值迁移",
+  "screen_width": 2560,
+  "screen_height": 1600,
+  "dpi_percent": 150,
+  "browser_zoom": 100,
+  "edge_version": "",
+  "operator": "龚志豪",
+  "note": "由 V1.0 campus_native_login.py 中的硬编码标定值原样迁移；button.png/captcha.png 模板需用 calibrate_profile.py 在成功认证截屏上裁出后放入本目录，模板匹配路径才会生效。"
+}

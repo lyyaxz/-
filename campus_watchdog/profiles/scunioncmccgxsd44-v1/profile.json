@@ -1,0 +1,46 @@
+{
+  "name": "scunioncmccgxsd44-v1",
+  "match": {
+    "url_contains": "scunioncmccgxsd44",
+    "title_contains": "校园宽带"
+  },
+  "screen": {
+    "width": 2560,
+    "height": 1600,
+    "dpi_percent": 150,
+    "browser_zoom": 100
+  },
+  "anchor": {
+    "hsv_low": [155, 110, 120],
+    "hsv_high": [179, 255, 255],
+    "min_area": 8000,
+    "min_width": 200,
+    "min_y_ratio": 0.45,
+    "base_button_width": 460
+  },
+  "fields": {
+    "roi_left": 450,
+    "roi_right": 270,
+    "bright_min": 190,
+    "row_threshold": 150,
+    "peak_ratio": 0.6,
+    "max_border_thickness": 5
+  },
+  "captcha": {
+    "offset_left": 70,
+    "offset_right": 345,
+    "pad_top": 5,
+    "pad_bottom": 10,
+    "upscale": 2,
+    "length": 4
+  },
+  "prefill": {
+    "username_white_min": 800,
+    "password_white_min": 150,
+    "inner_margin_x": 130,
+    "inner_margin_y": 18,
+    "inner_margin_right": 20
+  },
+  "template_match_threshold": 0.82,
+  "template_scales": [0.8, 0.85, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15, 1.2, 1.25]
+}

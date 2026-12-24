@@ -1,0 +1,10 @@
+# campus-network V2.0 Windows 侧运行依赖（campus_watchdog）
+# 安装：python -m pip install -r requirements.txt
+pywin32>=306            # win32cred / win32crypt(DPAPI) / win32security / win32event / win32gui / win32com
+opencv-python>=4.8      # template/captcha 图像处理
+numpy>=1.24
+Pillow>=10.0
+ddddocr>=1.4            # 验证码识别（依赖 onnxruntime）
+onnxruntime>=1.16
+paramiko>=3.0           # 路由器侧 SSH 探测（guard / watchdog）
+playwright>=1.40        # 仅已停用的 campus_autologin.py 存档参考使用；走系统 Edge(msedge) 通道，无需额外下载浏览器内核
